@@ -9,7 +9,6 @@
 
 - Noto Serif TC、Noto Sans TC（Google）
 - Big Shoulders Display（Patric King）
-
 # 素材授權
 
 ## 敵人圖示：game-icons.net
