@@ -18,11 +18,19 @@ html{height:100dvh}body{height:100dvh}
 #game-frame{position:absolute;left:0;top:0;width:1280px;height:720px;border:0;transform-origin:0 0;background:#3a3532}
 #rotate{position:fixed;inset:0;display:none;align-items:center;justify-content:center;flex-direction:column;gap:12px;color:#efe4cc;font:600 18px/1.6 "Noto Sans TC","PingFang TC",sans-serif;text-align:center;padding:16px;background:#2b2622}
 #rotate svg{width:64px;height:64px}
+#fs{position:fixed;z-index:5;top:max(6px,env(safe-area-inset-top,0px));left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:5px;padding:5px 11px;border:1px solid rgba(239,228,204,.45);border-radius:999px;background:rgba(43,38,34,.72);color:#efe4cc;font:600 12px/1 "Noto Sans TC","PingFang TC",sans-serif;cursor:pointer}
+#fs svg{width:14px;height:14px}
+#fs:focus-visible{outline:2px solid #e2c27c;outline-offset:2px}
+#fs[hidden],#fs-tip[hidden]{display:none}
+#fs-tip{position:fixed;inset:0;z-index:6;display:flex;align-items:center;justify-content:center;background:rgba(20,17,15,.82);color:#efe4cc;font:500 15px/1.8 "Noto Sans TC","PingFang TC",sans-serif;text-align:center;padding:16px}
+#fs-tip small{opacity:.7}
 @media (orientation:portrait) and (max-width:820px){#rotate{display:flex}}
 </style>
 </head>
 <body>
 <div id="stage"><div id="box"><iframe id="game-frame" src="./game.html" title="永滅故事集・卡牌肉鴿"></iframe></div></div>
+<button id="fs" type="button" aria-label="全螢幕"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>全螢幕</button>
+<div id="fs-tip" hidden><div><b>iPhone 不支援網頁全螢幕</b><br>請在 Safari 按下方的「分享」→「加入主畫面」，<br>之後從主畫面的圖示打開，就會是全螢幕。<br><small>點一下關閉</small></div></div>
 <div id="rotate"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3"><rect x="18" y="6" width="28" height="52" rx="4"/><path d="M8 40a24 24 0 0 0 20 18M56 24A24 24 0 0 0 36 6"/></svg><div>請把手機橫過來玩</div></div>
 <script>
 (function(){
@@ -34,13 +42,18 @@ html{height:100dvh}body{height:100dvh}
     f.style.width=vw+'px'; f.style.transform='scale('+z+')'; b.style.width=(vw*z)+'px'; b.style.height=(720*z)+'px';
   }
   addEventListener('resize',fit); addEventListener('orientationchange',fit); fit();
-  // 第一次點畫面時切成全螢幕（Android 的瀏覽器支援；iPhone 請用「加入主畫面」）
-  var tried=false;
-  function full(){ if(tried) return; tried=true; var d=document.documentElement;
-    try { var p=(d.requestFullscreen||d.webkitRequestFullscreen||function(){}).call(d,{navigationUI:'hide'}); if(p&&p.catch) p.catch(function(){}); } catch(e){}
-    try { if(screen.orientation&&screen.orientation.lock) screen.orientation.lock('landscape').catch(function(){}); } catch(e){} }
-  addEventListener('pointerdown',full,true);
-  try { f.addEventListener('load',function(){ try { f.contentWindow.addEventListener('pointerdown',full,true); } catch(e){} }); } catch(e){}
+  // 全螢幕按鈕：Android／電腦用 Fullscreen API；iPhone 的 Safari 不給網頁全螢幕，改教玩家「加入主畫面」
+  var fs=document.getElementById('fs'), tip=document.getElementById('fs-tip'), d=document.documentElement;
+  var canFs=!!(d.requestFullscreen||d.webkitRequestFullscreen);
+  var standalone=matchMedia('(display-mode: fullscreen), (display-mode: standalone)').matches||navigator.standalone;
+  function isFull(){ return !!(document.fullscreenElement||document.webkitFullscreenElement); }
+  function sync(){ fs.hidden = standalone || isFull(); setTimeout(fit,50); }
+  fs.addEventListener('click',function(){
+    if(!canFs){ tip.hidden=false; return; }
+    try { var r=(d.requestFullscreen||d.webkitRequestFullscreen).call(d,{navigationUI:'hide'}); if(r&&r.then) r.then(function(){ try{ screen.orientation.lock('landscape').catch(function(){}); }catch(e){} }).catch(function(){ tip.hidden=false; }); } catch(e){ tip.hidden=false; }
+  });
+  tip.addEventListener('click',function(){ tip.hidden=true; });
+  document.addEventListener('fullscreenchange',sync); document.addEventListener('webkitfullscreenchange',sync); sync();
 })();
 </script>
 </body>
