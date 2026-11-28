@@ -1,0 +1,554 @@
+{
+  "schemaVersion": 1,
+  "engine": "wav",
+  "sounds": {
+    "arcade-kill-confirm-dry-ceramic-stamp": {
+      "loopable": false,
+      "level": "balanced",
+      "masterSha256": "eb3beb42f69630d880ef07a680d66b9ecdfa7b591837e4b86e627cc590a72b1e",
+      "files": [
+        {
+          "path": "audio/arcade-kill-confirm-dry-ceramic-stamp-01.wav",
+          "sha256": "ad800c3533e2b14e8bf41b5f29187bc1c0905fb5ca7ee8248811bf77e3ca9bce",
+          "seed": 104729
+        },
+        {
+          "path": "audio/arcade-kill-confirm-dry-ceramic-stamp-02.wav",
+          "sha256": "7a3c3cfe19bb8b766af7bf81de819dd02c6a5094e8a34a47a18e5c0eb718d72f",
+          "seed": 112920
+        },
+        {
+          "path": "audio/arcade-kill-confirm-dry-ceramic-stamp-03.wav",
+          "sha256": "a5692b1a8d360178c3fe2011dd4099b98faf7c80da854c73e8561ee8ecbb9f9a",
+          "seed": 121111
+        }
+      ],
+      "credits": []
+    },
+    "book-cover-shut": {
+      "loopable": false,
+      "level": "balanced",
+      "masterSha256": "e7e1e12629b0f2c0da7929bae0fe26a3fcffb88fc1b8beb4313078983a649764",
+      "files": [
+        {
+          "path": "audio/book-cover-shut-01.wav",
+          "sha256": "6a4dfa5230597495ef4cb0d44431e23324b33c1e98474d1f6783be1dbefcb971",
+          "seed": 104729
+        },
+        {
+          "path": "audio/book-cover-shut-02.wav",
+          "sha256": "2d4cf92e1a8101f32887250366dd5f0478ddae31649a2675964f19ea7a2ca289",
+          "seed": 112920
+        },
+        {
+          "path": "audio/book-cover-shut-03.wav",
+          "sha256": "6a4dfa5230597495ef4cb0d44431e23324b33c1e98474d1f6783be1dbefcb971",
+          "seed": 121111
+        }
+      ],
+      "credits": [
+        {
+          "title": "buchklapp",
+          "author": "opriema",
+          "url": "https://freesound.org/people/opriema/sounds/749741/",
+          "license": "CC0-1.0",
+          "verifiedOn": "2026-11-21"
+        }
+      ]
+    },
+    "card-discard-closes-a-turn": {
+      "loopable": false,
+      "level": "balanced",
+      "masterSha256": "d3c1b2f2db6e7ced56002f19272188fd468775f383372f7f2c0bc0f2d662dd45",
+      "files": [
+        {
+          "path": "audio/card-discard-closes-a-turn-01.wav",
+          "sha256": "6cfcc988ba8d8c1110a8fa2554fcf335e72ae51304d254bc65d73b0577dd9f1e",
+          "seed": 104729
+        },
+        {
+          "path": "audio/card-discard-closes-a-turn-02.wav",
+          "sha256": "cd1e954241253c5f2b2cb87d784e52ea22cda3c09ab2209902eaedd1fbcd9b89",
+          "seed": 112920
+        },
+        {
+          "path": "audio/card-discard-closes-a-turn-03.wav",
+          "sha256": "9cdcf238c2f9ae8d83afab61cd25bb268ada14e22ba8aa7da0c9e7c22e96bad8",
+          "seed": 121111
+        }
+      ],
+      "credits": [
+        {
+          "title": "Page Flip",
+          "author": "qubodup",
+          "url": "https://freesound.org/people/qubodup/sounds/442858/",
+          "license": "CC0-1.0",
+          "verifiedOn": "2026-11-21"
+        },
+        {
+          "title": "SWITCH BUTTON PRESSING.wav",
+          "author": "EricsSoundschmiede",
+          "url": "https://freesound.org/people/EricsSoundschmiede/sounds/457411/",
+          "license": "CC0-1.0",
+          "verifiedOn": "2026-11-21"
+        }
+      ]
+    },
+    "card-reveal-flips-into-focus": {
+      "loopable": false,
+      "level": "balanced",
+      "masterSha256": "8d9ee8b93d734abbfe59dd150634214bae3fada0b29a5271d4e98217d27865fe",
+      "files": [
+        {
+          "path": "audio/card-reveal-flips-into-focus-01.wav",
+          "sha256": "573f7eda92a0d3b3f611bab6e249c02555d914c94c4de1f5d50a5bd676a58100",
+          "seed": 104729
+        },
+        {
+          "path": "audio/card-reveal-flips-into-focus-02.wav",
+          "sha256": "5b9992b696052af5142f3c7e0b3f329dc8f8f582961cea4f94b1af51887cd9dc",
+          "seed": 112920
+        },
+        {
+          "path": "audio/card-reveal-flips-into-focus-03.wav",
+          "sha256": "b813efc42605a3adbff867c8b7135a189602e4a35c15d104c6501c6b4d02309d",
+          "seed": 121111
+        }
+      ],
+      "credits": [
+        {
+          "title": "Page Flip",
+          "author": "qubodup",
+          "url": "https://freesound.org/people/qubodup/sounds/442858/",
+          "license": "CC0-1.0",
+          "verifiedOn": "2026-11-21"
+        },
+        {
+          "title": "Normal click",
+          "author": "Breviceps",
+          "url": "https://freesound.org/people/Breviceps/sounds/448086/",
+          "license": "CC0-1.0",
+          "verifiedOn": "2026-11-21"
+        }
+      ]
+    },
+    "coin-counter-deposit-accept": {
+      "loopable": false,
+      "level": "balanced",
+      "masterSha256": "8d86b0cbb9c538f828ee9094a66b143552f4f9a09b059176575ef78763adaa39",
+      "files": [
+        {
+          "path": "audio/coin-counter-deposit-accept-01.wav",
+          "sha256": "0b162130f060e416c63ef384e953046d29a18a785bbee4577fe2924295b1dbd4",
+          "seed": 104729
+        },
+        {
+          "path": "audio/coin-counter-deposit-accept-02.wav",
+          "sha256": "9b54efbf9788d5eadb6cf7a595c9df7b2d31e31004809cd0fb94d63f6a2d8039",
+          "seed": 112920
+        },
+        {
+          "path": "audio/coin-counter-deposit-accept-03.wav",
+          "sha256": "d5d3b6d78b7959ba8acba625883526c826874e0e323aaec12e649b2f8609a44e",
+          "seed": 121111
+        }
+      ],
+      "credits": [
+        {
+          "title": "Keyboard Typing 001.wav",
+          "author": "ristooooo1",
+          "url": "https://freesound.org/people/ristooooo1/sounds/539146/",
+          "license": "CC0-1.0",
+          "verifiedOn": "2026-11-21"
+        },
+        {
+          "title": "Steel Drawer Open & Close",
+          "author": "The_Isot_is_Back",
+          "url": "https://freesound.org/people/The_Isot_is_Back/sounds/643502/",
+          "license": "CC0-1.0",
+          "verifiedOn": "2026-11-21"
+        }
+      ]
+    },
+    "critical-hit-hard-ceramic-doublet": {
+      "loopable": false,
+      "level": "balanced",
+      "masterSha256": "e36eb0827e6ec3275612bbf259e9d9fadc83289c116c7448a6ff4d10f75831f2",
+      "files": [
+        {
+          "path": "audio/critical-hit-hard-ceramic-doublet-01.wav",
+          "sha256": "9152a19deb5f0b4c445353f910e5287f4589dca0ed3c9e54fedbb0685de9462b",
+          "seed": 104729
+        },
+        {
+          "path": "audio/critical-hit-hard-ceramic-doublet-02.wav",
+          "sha256": "415d8048c55454ced5b7c4b85d203b549fcb0760620f1d1afad55964ec821e5f",
+          "seed": 112920
+        },
+        {
+          "path": "audio/critical-hit-hard-ceramic-doublet-03.wav",
+          "sha256": "4f9f096c53742c629d9fcd40444e7ea210434aa4ba76ccc97bea7332417de296",
+          "seed": 121111
+        }
+      ],
+      "credits": []
+    },
+    "dull-torso-hit-followed-by-cloth": {
+      "loopable": false,
+      "level": "balanced",
+      "masterSha256": "07ff906b747ac05d43fd6ec46e854aff4a5cb6735a56429666107672537fb4fa",
+      "files": [
+        {
+          "path": "audio/dull-torso-hit-followed-by-cloth-01.wav",
+          "sha256": "a63119a55211d12b4050fd41bac76cf60c01a478145ea3a0709d68e72604e8ae",
+          "seed": 104729
+        },
+        {
+          "path": "audio/dull-torso-hit-followed-by-cloth-02.wav",
+          "sha256": "22127a9dd9f795aef876b14afbdeccdf36fee4b3b9ac8569a4e2223bcc444772",
+          "seed": 112920
+        },
+        {
+          "path": "audio/dull-torso-hit-followed-by-cloth-03.wav",
+          "sha256": "4109d6126546a66d0febb9a472095a3788c9842e1d1d5eb869d511f2d406ac2d",
+          "seed": 121111
+        }
+      ],
+      "credits": [
+        {
+          "title": "Feet Landing On Ground",
+          "author": "elynch0901",
+          "url": "https://freesound.org/people/elynch0901/sounds/464489/",
+          "license": "CC0-1.0",
+          "verifiedOn": "2026-11-21"
+        },
+        {
+          "title": "Foley_Clothes_Jacket_Whoosh_Sequence_Stereo.wav",
+          "author": "Nox_Sound",
+          "url": "https://freesound.org/people/Nox_Sound/sounds/495390/",
+          "license": "CC0-1.0",
+          "verifiedOn": "2026-11-21"
+        },
+        {
+          "title": "Rustling foliage.WAV",
+          "author": "DDT197",
+          "url": "https://freesound.org/people/DDT197/sounds/445788/",
+          "license": "CC0-1.0",
+          "verifiedOn": "2026-11-21"
+        }
+      ]
+    },
+    "energy-shield-block": {
+      "loopable": false,
+      "level": "balanced",
+      "masterSha256": "8751e0b1d9d1fe9ec1572dfef4b9284dd8f128157fdb6e6e8ab27db25bf3ff5a",
+      "files": [
+        {
+          "path": "audio/energy-shield-block-01.wav",
+          "sha256": "72b9b5d3917efb89c8bfceaf344580aaad9d2f4b9c8e03eca8c848147322f129",
+          "seed": 104729
+        },
+        {
+          "path": "audio/energy-shield-block-02.wav",
+          "sha256": "cd4e26dd55e79ff6b136743225591f2ee42bb75b357cc153beca0b4f43aa06c0",
+          "seed": 112920
+        },
+        {
+          "path": "audio/energy-shield-block-03.wav",
+          "sha256": "294615af49293bffcd5db40c50bc625e79c27cb9057df54dcdb907c711ecc54e",
+          "seed": 121111
+        }
+      ],
+      "credits": [
+        {
+          "title": "Car peels off",
+          "author": "therisingorder",
+          "url": "https://freesound.org/people/therisingorder/sounds/271337/",
+          "license": "CC0-1.0",
+          "verifiedOn": "2026-11-21"
+        },
+        {
+          "title": "Wooden Chest Lid Latches Open.wav",
+          "author": "The_Frisbee_of_Peace",
+          "url": "https://freesound.org/people/The_Frisbee_of_Peace/sounds/573653/",
+          "license": "CC0-1.0",
+          "verifiedOn": "2026-11-21"
+        }
+      ]
+    },
+    "flesh-impact": {
+      "loopable": false,
+      "level": "balanced",
+      "masterSha256": "983e38ce536ebf9269e70d4b7444eb693c8d85a9c4f79edf527abd62aafc42cc",
+      "files": [
+        {
+          "path": "audio/flesh-impact-01.wav",
+          "sha256": "df22c52c739e31eb87a96e1a54cf300b251514ef247bcf5021c3c22a3b849d98",
+          "seed": 104729
+        },
+        {
+          "path": "audio/flesh-impact-02.wav",
+          "sha256": "b901309fb147b4f22f0ca12b69369d9937b082a178f581f9e56dfcb9aa7cda9f",
+          "seed": 112920
+        },
+        {
+          "path": "audio/flesh-impact-03.wav",
+          "sha256": "33c24f3d06d04547a11f8d12cf16b445ce7b065be45811b23648afbd27f12636",
+          "seed": 121111
+        }
+      ],
+      "credits": [
+        {
+          "title": "Cabbage being chopped 2.wav",
+          "author": "MessyAcousticApocalypse666",
+          "url": "https://freesound.org/people/MessyAcousticApocalypse666/sounds/594781/",
+          "license": "CC0-1.0",
+          "verifiedOn": "2026-11-21"
+        },
+        {
+          "title": "digging into mud.wav",
+          "author": "Stefan21100190",
+          "url": "https://freesound.org/people/Stefan21100190/sounds/593113/",
+          "license": "CC0-1.0",
+          "verifiedOn": "2026-11-21"
+        }
+      ]
+    },
+    "healing-spell-bloom": {
+      "loopable": false,
+      "level": "balanced",
+      "masterSha256": "3c105af4b9f8c32b05bf7b9d029fdd0dfef8db561268d8001fe547f1e4881f76",
+      "files": [
+        {
+          "path": "audio/healing-spell-bloom-01.wav",
+          "sha256": "61a84c5678a0163a906d5f5e56991b62c4f81d59d76e8d3acfc2b230b6026e22",
+          "seed": 104729
+        },
+        {
+          "path": "audio/healing-spell-bloom-02.wav",
+          "sha256": "6d55287fb24f1af3d5f82382d1492cfd728ccbb730ccc8ecc18b0c4da8a7aa5d",
+          "seed": 112920
+        },
+        {
+          "path": "audio/healing-spell-bloom-03.wav",
+          "sha256": "87247b46728951097483e299f00acd89d84a89516f24ee94602406c27beb8ec2",
+          "seed": 121111
+        }
+      ],
+      "credits": []
+    },
+    "loadout-card-card-lift": {
+      "loopable": false,
+      "level": "balanced",
+      "masterSha256": "b5ea436c25fc7f5571dc63dbd6e9582ebb60c041593b0b9948d539a73e98c243",
+      "files": [
+        {
+          "path": "audio/loadout-card-card-lift-01.wav",
+          "sha256": "11babd255d794c20517b5fb36cfdf2430ad8167cddd8f40650144a658dcf5d7f",
+          "seed": 104729
+        },
+        {
+          "path": "audio/loadout-card-card-lift-02.wav",
+          "sha256": "0077f09005cda99e6c54d3eb053d29c36c77ab59008a127592ba763d5e52d2f0",
+          "seed": 112920
+        },
+        {
+          "path": "audio/loadout-card-card-lift-03.wav",
+          "sha256": "2ece291d4c510d4bd6b33162dd83a09dc689786e60a67fb5a51036be1334be69",
+          "seed": 121111
+        }
+      ],
+      "credits": [
+        {
+          "title": "A paper bag filled with tea 1",
+          "author": "fthgurdy",
+          "url": "https://freesound.org/people/fthgurdy/sounds/377634/",
+          "license": "CC0-1.0",
+          "verifiedOn": "2026-11-21"
+        },
+        {
+          "title": "SWITCH BUTTON PRESSING.wav",
+          "author": "EricsSoundschmiede",
+          "url": "https://freesound.org/people/EricsSoundschmiede/sounds/457411/",
+          "license": "CC0-1.0",
+          "verifiedOn": "2026-11-21"
+        }
+      ]
+    },
+    "loadout-card-deck-close": {
+      "loopable": false,
+      "level": "balanced",
+      "masterSha256": "a02329001b8f208cdfc740fc7f856b64fbed012e6d90253263e21b95e29c4d29",
+      "files": [
+        {
+          "path": "audio/loadout-card-deck-close-01.wav",
+          "sha256": "c9ac5d7796215c4beba3473e3244e908b840093884d423e230492dd026fe835e",
+          "seed": 104729
+        },
+        {
+          "path": "audio/loadout-card-deck-close-02.wav",
+          "sha256": "a4a0884a9340f3d3553a100daf0637727d6311b735c972745c88a31ff0f677c4",
+          "seed": 112920
+        },
+        {
+          "path": "audio/loadout-card-deck-close-03.wav",
+          "sha256": "479d63273bfccf66b23a664fd49d78ee452c7726ae445d257632071b9debc96b",
+          "seed": 121111
+        }
+      ],
+      "credits": [
+        {
+          "title": "A paper bag filled with tea 1",
+          "author": "fthgurdy",
+          "url": "https://freesound.org/people/fthgurdy/sounds/377634/",
+          "license": "CC0-1.0",
+          "verifiedOn": "2026-11-21"
+        },
+        {
+          "title": "SWITCH BUTTON PRESSING.wav",
+          "author": "EricsSoundschmiede",
+          "url": "https://freesound.org/people/EricsSoundschmiede/sounds/457411/",
+          "license": "CC0-1.0",
+          "verifiedOn": "2026-11-21"
+        }
+      ]
+    },
+    "loadout-card-fan-deck": {
+      "loopable": false,
+      "level": "balanced",
+      "masterSha256": "83c182323f83a42220a1b94322d10ca7e35c783dccf5c53151b7b9a1cec64c03",
+      "files": [
+        {
+          "path": "audio/loadout-card-fan-deck-01.wav",
+          "sha256": "5998c80696c010207285bc228316511a7132e8951eb308c0cc6ff19594932561",
+          "seed": 104729
+        },
+        {
+          "path": "audio/loadout-card-fan-deck-02.wav",
+          "sha256": "24aafc421fa0d129e547f291c42ae0110fb04e97fab7caa38c3567f5101fabe0",
+          "seed": 112920
+        },
+        {
+          "path": "audio/loadout-card-fan-deck-03.wav",
+          "sha256": "5481f8464222c9b6552e0e743d4b959cec8d253b72e87f846482bdbea98a54c9",
+          "seed": 121111
+        }
+      ],
+      "credits": [
+        {
+          "title": "A paper bag filled with tea 1",
+          "author": "fthgurdy",
+          "url": "https://freesound.org/people/fthgurdy/sounds/377634/",
+          "license": "CC0-1.0",
+          "verifiedOn": "2026-11-21"
+        },
+        {
+          "title": "Page Flip",
+          "author": "qubodup",
+          "url": "https://freesound.org/people/qubodup/sounds/442858/",
+          "license": "CC0-1.0",
+          "verifiedOn": "2026-11-21"
+        },
+        {
+          "title": "SWITCH BUTTON PRESSING.wav",
+          "author": "EricsSoundschmiede",
+          "url": "https://freesound.org/people/EricsSoundschmiede/sounds/457411/",
+          "license": "CC0-1.0",
+          "verifiedOn": "2026-11-21"
+        }
+      ]
+    },
+    "loadout-card-slot-confirm": {
+      "loopable": false,
+      "level": "balanced",
+      "masterSha256": "f3b633ab2f9d360edc4c166e3a6a17702c9e6a5afa40fda57c966ea0c8661ea6",
+      "files": [
+        {
+          "path": "audio/loadout-card-slot-confirm-01.wav",
+          "sha256": "32397e177304d7986691b0a201657f23b4c4670778cc5c6986c54a2520c200b2",
+          "seed": 104729
+        },
+        {
+          "path": "audio/loadout-card-slot-confirm-02.wav",
+          "sha256": "d2bd8aaf89c3c950798b31ca508f7ad45238c6906388da3dd917e5f3be7918a6",
+          "seed": 112920
+        },
+        {
+          "path": "audio/loadout-card-slot-confirm-03.wav",
+          "sha256": "36777604b2a851a94cb1e288c5927d5a6a79fec6e8aa895d9d49f772f1cde102",
+          "seed": 121111
+        }
+      ],
+      "credits": [
+        {
+          "title": "A paper bag filled with tea 1",
+          "author": "fthgurdy",
+          "url": "https://freesound.org/people/fthgurdy/sounds/377634/",
+          "license": "CC0-1.0",
+          "verifiedOn": "2026-11-21"
+        },
+        {
+          "title": "SWITCH BUTTON PRESSING.wav",
+          "author": "EricsSoundschmiede",
+          "url": "https://freesound.org/people/EricsSoundschmiede/sounds/457411/",
+          "license": "CC0-1.0",
+          "verifiedOn": "2026-11-21"
+        }
+      ]
+    },
+    "mechanical-ui-click": {
+      "loopable": false,
+      "level": "balanced",
+      "masterSha256": "a8d84f17c9d6e1f5a8750cc89ea7acebc4833efd736985643fb06e3090b02d18",
+      "files": [
+        {
+          "path": "audio/mechanical-ui-click-01.wav",
+          "sha256": "75308484dc2bb2da53509ec1038a54facffb9585879b7505e5bd6c34c712ce91",
+          "seed": 104729
+        },
+        {
+          "path": "audio/mechanical-ui-click-02.wav",
+          "sha256": "c6241a566f427455dd586bba3d7766919900dad451df70b8b2c343b6bb1a00c0",
+          "seed": 112920
+        },
+        {
+          "path": "audio/mechanical-ui-click-03.wav",
+          "sha256": "7ed86e46c3c0c901d4bb5f21ed29347bf3e1b234b968624fad49144b8337f8fd",
+          "seed": 121111
+        }
+      ],
+      "credits": [
+        {
+          "title": "Light Switch ON / OFF",
+          "author": "FillSoko",
+          "url": "https://freesound.org/people/FillSoko/sounds/257958/",
+          "license": "CC0-1.0",
+          "verifiedOn": "2026-11-21"
+        }
+      ]
+    },
+    "quest-completed-chime": {
+      "loopable": false,
+      "level": "balanced",
+      "masterSha256": "f363a7861927ea428afa35075ec66bdb150a3267d4f4e0c33928ad30c9e0d8db",
+      "files": [
+        {
+          "path": "audio/quest-completed-chime-01.wav",
+          "sha256": "638bbf25decc4930d25c823f52747d245339b56f420bc9eab548a3d295d842c3",
+          "seed": 104729
+        },
+        {
+          "path": "audio/quest-completed-chime-02.wav",
+          "sha256": "86f354795f077763e9d1b57cc78041752efe716f9233293f4a033f6e74e9eb3a",
+          "seed": 112920
+        },
+        {
+          "path": "audio/quest-completed-chime-03.wav",
+          "sha256": "32fb80cd7ccd389fe6cb258fc1168f29105393f7aba120c9850c60b2dc66db5b",
+          "seed": 121111
+        }
+      ],
+      "credits": []
+    }
+  }
+}

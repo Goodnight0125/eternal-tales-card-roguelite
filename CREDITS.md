@@ -62,3 +62,9 @@
 
 - 主任立牌、意圖圖示：程式畫的 SVG（`src/ui/director-art.ts`、`src/ui/stage-art.ts`），沒有外部素材。
 - 字型：Noto Serif TC、Noto Sans TC（SIL OFL 1.1）、Big Shoulders Display（SIL OFL 1.1），透過 Fontsource 套件載入。
+
+## 音效：Lumina SFX
+
+戰鬥音效（`public/sfx/audio/`，16 種、每種 3 個變化的 WAV）用 [Lumina SFX](https://github.com/LuminaBench/lumina-sfx) 離線產生。授權允許用在個人和商業遊戲裡，免版稅、**不需要署名**；禁止把整套音效庫當成音效包、素材庫、訓練資料或 agent skill 再散布。原型只放了用到的 48 個檔案，各檔的種子和校驗碼在 `public/sfx/manifest.json`（產生工具的錄音來源署名也在裡面，保留這個檔）。
+
+用到的音效：mechanical-ui-click、loadout-card-card-lift、card-reveal-flips-into-focus、dull-torso-hit-followed-by-cloth、flesh-impact、critical-hit-hard-ceramic-doublet、arcade-kill-confirm-dry-ceramic-stamp、energy-shield-block、loadout-card-slot-confirm、healing-spell-bloom、coin-counter-deposit-accept、loadout-card-deck-close、card-discard-closes-a-turn、loadout-card-fan-deck、quest-completed-chime、book-cover-shut。對應的遊戲事件在 `src/ui/sfx.ts`。
