@@ -3,9 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="永滅卡牌">
+<meta name="theme-color" content="#2b2622">
+<link rel="manifest" href="./manifest.webmanifest">
 <title>永滅故事集・卡牌肉鴿</title>
 <style>
 html,body{height:100%;margin:0;background:#2b2622;overflow:hidden}
+html{height:100dvh}body{height:100dvh}
 #stage{position:fixed;inset:0;display:flex;align-items:center;justify-content:center}
 #box{position:relative;overflow:hidden}
 #game-frame{position:absolute;left:0;top:0;width:1280px;height:720px;border:0;transform-origin:0 0;background:#3a3532}
@@ -20,8 +27,20 @@ html,body{height:100%;margin:0;background:#2b2622;overflow:hidden}
 <script>
 (function(){
   var f=document.getElementById('game-frame'), b=document.getElementById('box'), s=document.getElementById('stage');
-  function fit(){ var z=Math.min(s.clientWidth/1280, s.clientHeight/720); f.style.transform='scale('+z+')'; b.style.width=(1280*z)+'px'; b.style.height=(720*z)+'px'; }
+  // 高度固定 720（版面最矮只撐得住 720），寬度跟著螢幕比例拉長，所以橫拿的手機會滿版、不留黑邊
+  function fit(){
+    var W=s.clientWidth, H=s.clientHeight, z=H/720, vw=W/z;
+    if (vw<1280){ vw=1280; z=W/1280; }
+    f.style.width=vw+'px'; f.style.transform='scale('+z+')'; b.style.width=(vw*z)+'px'; b.style.height=(720*z)+'px';
+  }
   addEventListener('resize',fit); addEventListener('orientationchange',fit); fit();
+  // 第一次點畫面時切成全螢幕（Android 的瀏覽器支援；iPhone 請用「加入主畫面」）
+  var tried=false;
+  function full(){ if(tried) return; tried=true; var d=document.documentElement;
+    try { var p=(d.requestFullscreen||d.webkitRequestFullscreen||function(){}).call(d,{navigationUI:'hide'}); if(p&&p.catch) p.catch(function(){}); } catch(e){}
+    try { if(screen.orientation&&screen.orientation.lock) screen.orientation.lock('landscape').catch(function(){}); } catch(e){} }
+  addEventListener('pointerdown',full,true);
+  try { f.addEventListener('load',function(){ try { f.contentWindow.addEventListener('pointerdown',full,true); } catch(e){} }); } catch(e){}
 })();
 </script>
 </body>
