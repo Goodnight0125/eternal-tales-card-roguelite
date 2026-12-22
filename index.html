@@ -19,6 +19,8 @@ html{height:100dvh}body{height:100dvh}
 #rotate{position:fixed;inset:0;display:none;align-items:center;justify-content:center;flex-direction:column;gap:12px;color:#efe4cc;font:600 18px/1.6 "Noto Sans TC","PingFang TC",sans-serif;text-align:center;padding:16px;background:#2b2622}
 #rotate svg{width:64px;height:64px}
 #fs{position:fixed;z-index:5;top:max(6px,env(safe-area-inset-top,0px));left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:5px;padding:5px 11px;border:1px solid rgba(239,228,204,.45);border-radius:999px;background:rgba(43,38,34,.72);color:#efe4cc;font:600 12px/1 "Noto Sans TC","PingFang TC",sans-serif;cursor:pointer}
+/* 手機版面沒有空位一直放這顆：放在總局右上的空處，過幾秒自己收起來 */
+#fs.phone{left:72%}
 #fs svg{width:14px;height:14px}
 #fs:focus-visible{outline:2px solid #e2c27c;outline-offset:2px}
 #fs[hidden],#fs-tip[hidden]{display:none}
@@ -35,19 +37,27 @@ html{height:100dvh}body{height:100dvh}
 <script>
 (function(){
   var f=document.getElementById('game-frame'), b=document.getElementById('box'), s=document.getElementById('stage');
-  // 高度固定 720（版面最矮只撐得住 720），寬度跟著螢幕比例拉長，所以橫拿的手機會滿版、不留黑邊
+  // 寬度跟著螢幕比例拉長，所以會滿版、不留黑邊。電腦用 720 高的版面；
+  // 橫拿的手機（矮於 560）用 400 高的手機版面（game.html 裡的 phone.css），字和按鈕才夠大
   function fit(){
-    var W=s.clientWidth, H=s.clientHeight, z=H/720, vw=W/z;
-    if (vw<1280){ vw=1280; z=W/1280; }
-    f.style.width=vw+'px'; f.style.transform='scale('+z+')'; b.style.width=(vw*z)+'px'; b.style.height=(720*z)+'px';
+    var W=s.clientWidth, H=s.clientHeight, phone=H<560, base=phone?400:720, min=phone?800:1280;
+    document.getElementById('fs').classList.toggle('phone',phone);
+    var z=H/base, vw=W/z, vh=base;
+    if (vw<min){ vw=min; z=W/min; if(phone) vh=Math.min(H/z,540); }
+    f.style.width=vw+'px'; f.style.height=vh+'px'; f.style.transform='scale('+z+')'; b.style.width=(vw*z)+'px'; b.style.height=(vh*z)+'px';
   }
-  addEventListener('resize',fit); addEventListener('orientationchange',fit); fit();
+  addEventListener('resize',fit); addEventListener('orientationchange',function(){ fit(); sync(); }); fit();
   // 全螢幕按鈕：Android／電腦用 Fullscreen API；iPhone 的 Safari 不給網頁全螢幕，改教玩家「加入主畫面」
   var fs=document.getElementById('fs'), tip=document.getElementById('fs-tip'), d=document.documentElement;
   var canFs=!!(d.requestFullscreen||d.webkitRequestFullscreen);
   var standalone=matchMedia('(display-mode: fullscreen), (display-mode: standalone)').matches||navigator.standalone;
   function isFull(){ return !!(document.fullscreenElement||document.webkitFullscreenElement); }
-  function sync(){ fs.hidden = standalone || isFull(); setTimeout(fit,50); }
+  var fsTimer=0;
+  function sync(){
+    fs.hidden = standalone || isFull(); setTimeout(fit,50);
+    clearTimeout(fsTimer);
+    if(!fs.hidden) fsTimer=setTimeout(function(){ if(fs.classList.contains('phone')&&innerWidth>innerHeight) fs.hidden=true; },12000);
+  }
   fs.addEventListener('click',function(){
     if(!canFs){ tip.hidden=false; return; }
     try { var r=(d.requestFullscreen||d.webkitRequestFullscreen).call(d,{navigationUI:'hide'}); if(r&&r.then) r.then(function(){ try{ screen.orientation.lock('landscape').catch(function(){}); }catch(e){} }).catch(function(){ tip.hidden=false; }); } catch(e){ tip.hidden=false; }
