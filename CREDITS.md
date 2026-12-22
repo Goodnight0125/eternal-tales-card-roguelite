@@ -9,13 +9,12 @@
 
 - Noto Serif TC、Noto Sans TC（Google）
 - Big Shoulders Display（Patric King）
-# 素材授權
 
 ## 敵人圖示：game-icons.net
 
 戰鬥畫面的敵人立牌用的是 [game-icons.net](https://game-icons.net) 的圖示，授權是 [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)，可以商用、可以修改，條件是署名。原型裡只改了顏色（改成米白剪影），沒有改形狀。
 
-取得方式：npm 套件 `@iconify-json/game-icons` 1.2.4（Iconify 整理的同一套圖示），用 `scripts/gi_extract.py` 只挑出用得到的 35 個，存成 `src/ui/enemy-icons.ts`；作者對照 game-icons 的 GitHub 原始檔（`game-icons/icons`）。要換圖示就改腳本裡的 `PICK` 再跑一次。
+取得方式：npm 套件 `@iconify-json/game-icons` 1.2.4（Iconify 整理的同一套圖示），用 `scripts/gi_extract.py` 只挑出用得到的 102 個（2026-12-22 為新 8 個世界泡補了 67 個），存成 `src/ui/enemy-icons.ts`；作者對照 game-icons 的 GitHub 原始檔（`game-icons/icons`）。要換圖示就改腳本裡的 `PICK` 再跑一次。
 
 標題畫面底下有署名。正式版要在製作人員名單也列上。
 
@@ -56,6 +55,73 @@
 | seedling | [sprout](https://game-icons.net/1x1/lorc/sprout.html) | Lorc |
 | thorn | [thorny-vine](https://game-icons.net/1x1/lorc/thorny-vine.html) | Lorc |
 | coreBranch | [tree-branch](https://game-icons.net/1x1/lorc/tree-branch.html) | Lorc |
+| moonDust | [dust-cloud](https://game-icons.net/1x1/lorc/dust-cloud.html) | Lorc |
+| tideGolem | [rock-golem](https://game-icons.net/1x1/delapouite/rock-golem.html) | Delapouite |
+| shardShade | [moon-claws](https://game-icons.net/1x1/lorc/moon-claws.html) | Lorc |
+| ringLamp | [lantern](https://game-icons.net/1x1/lorc/lantern.html) | Lorc |
+| tideColossus | [ice-golem](https://game-icons.net/1x1/delapouite/ice-golem.html) | Delapouite |
+| newMoon | [eclipse](https://game-icons.net/1x1/lorc/eclipse.html) | Lorc |
+| fullMoon | [evil-moon](https://game-icons.net/1x1/lorc/evil-moon.html) | Lorc |
+| silverMoon | [tarot-18-the-moon](https://game-icons.net/1x1/caro-asercion/tarot-18-the-moon.html) | Caro Asercion |
+| fakeStaff | [police-officer-head](https://game-icons.net/1x1/delapouite/police-officer-head.html) | Delapouite |
+| aetherCoin | [coinflip](https://game-icons.net/1x1/caro-asercion/coinflip.html) | Caro Asercion |
+| textbooks | [book-pile](https://game-icons.net/1x1/delapouite/book-pile.html) | Delapouite |
+| bridgeFixer | [auto-repair](https://game-icons.net/1x1/lorc/auto-repair.html) | Lorc |
+| signalTower | [tv-tower](https://game-icons.net/1x1/delapouite/tv-tower.html) | Delapouite |
+| auditor | [gavel](https://game-icons.net/1x1/lorc/gavel.html) | Lorc |
+| tiltScale | [unbalanced](https://game-icons.net/1x1/delapouite/unbalanced.html) | Delapouite |
+| fireling | [spark-spirit](https://game-icons.net/1x1/lorc/spark-spirit.html) | Lorc |
+| madNotebook | [evil-book](https://game-icons.net/1x1/lorc/evil-book.html) | Lorc |
+| moodSlime | [slime](https://game-icons.net/1x1/delapouite/slime.html) | Delapouite |
+| propRack | [trophies-shelf](https://game-icons.net/1x1/delapouite/trophies-shelf.html) | Delapouite |
+| timeAnchor | [time-synchronization](https://game-icons.net/1x1/delapouite/time-synchronization.html) | Delapouite |
+| trioFire | [flame](https://game-icons.net/1x1/carl-olsen/flame.html) | Carl Olsen |
+| trioWind | [tornado](https://game-icons.net/1x1/lorc/tornado.html) | Lorc |
+| trioRock | [stone-pile](https://game-icons.net/1x1/delapouite/stone-pile.html) | Delapouite |
+| stageFlame | [theater](https://game-icons.net/1x1/delapouite/theater.html) | Delapouite |
+| glyphGhost | [ghost](https://game-icons.net/1x1/lorc/ghost.html) | Lorc |
+| silentMemory | [hooded-figure](https://game-icons.net/1x1/darkzaitzev/hooded-figure.html) | DarkZaitzev |
+| lostBranch | [crossroad](https://game-icons.net/1x1/delapouite/crossroad.html) | Delapouite |
+| clockShard | [empty-hourglass](https://game-icons.net/1x1/lorc/empty-hourglass.html) | Lorc |
+| nonlinear | [infinity](https://game-icons.net/1x1/various-artists/infinity.html) | Various artists |
+| oldShade | [backward-time](https://game-icons.net/1x1/delapouite/backward-time.html) | Delapouite |
+| newShade | [extra-time](https://game-icons.net/1x1/delapouite/extra-time.html) | Delapouite |
+| gateEcho | [magic-gate](https://game-icons.net/1x1/lorc/magic-gate.html) | Lorc |
+| treadmill | [sprint](https://game-icons.net/1x1/lorc/sprint.html) | Lorc |
+| kettleDummy | [weight](https://game-icons.net/1x1/delapouite/weight.html) | Delapouite |
+| wheyMachine | [milk-carton](https://game-icons.net/1x1/rihlsul/milk-carton.html) | Rihlsul |
+| coachDoll | [whistle](https://game-icons.net/1x1/delapouite/whistle.html) | Delapouite |
+| squatRack | [weight-lifting-up](https://game-icons.net/1x1/delapouite/weight-lifting-up.html) | Delapouite |
+| benchMachine | [weight-lifting-down](https://game-icons.net/1x1/delapouite/weight-lifting-down.html) | Delapouite |
+| sandbag | [punching-bag](https://game-icons.net/1x1/delapouite/punching-bag.html) | Delapouite |
+| kerrySim | [boxing-glove](https://game-icons.net/1x1/lorc/boxing-glove.html) | Lorc |
+| escapee | [breaking-chain](https://game-icons.net/1x1/skoll/breaking-chain.html) | Skoll |
+| stalker | [human-target](https://game-icons.net/1x1/delapouite/human-target.html) | Delapouite |
+| stormCore | [lightning-storm](https://game-icons.net/1x1/lorc/lightning-storm.html) | Lorc |
+| blackDealer | [swap-bag](https://game-icons.net/1x1/lorc/swap-bag.html) | Lorc |
+| riftEater | [shark-jaws](https://game-icons.net/1x1/lorc/shark-jaws.html) | Lorc |
+| spyOfficer | [lock-spy](https://game-icons.net/1x1/delapouite/lock-spy.html) | Delapouite |
+| spyBomber | [time-bomb](https://game-icons.net/1x1/lorc/time-bomb.html) | Lorc |
+| calamityZero | [unstable-orb](https://game-icons.net/1x1/lorc/unstable-orb.html) | Lorc |
+| arbBot | [card-exchange](https://game-icons.net/1x1/delapouite/card-exchange.html) | Delapouite |
+| collector | [pay-money](https://game-icons.net/1x1/delapouite/pay-money.html) | Delapouite |
+| indexWalker | [chart](https://game-icons.net/1x1/delapouite/chart.html) | Delapouite |
+| futuresBroker | [shaking-hands](https://game-icons.net/1x1/delapouite/shaking-hands.html) | Delapouite |
+| vaultGuard | [strongbox](https://game-icons.net/1x1/delapouite/strongbox.html) | Delapouite |
+| bullTwin | [charging-bull](https://game-icons.net/1x1/delapouite/charging-bull.html) | Delapouite |
+| bearTwin | [bear-head](https://game-icons.net/1x1/delapouite/bear-head.html) | Delapouite |
+| wallBoard | [histogram](https://game-icons.net/1x1/delapouite/histogram.html) | Delapouite |
+| smuggler | [robber-mask](https://game-icons.net/1x1/delapouite/robber-mask.html) | Delapouite |
+| partyMember | [megaphone](https://game-icons.net/1x1/delapouite/megaphone.html) | Delapouite |
+| peepScanner | [cctv-camera](https://game-icons.net/1x1/delapouite/cctv-camera.html) | Delapouite |
+| cargoGuard | [sniffing-dog](https://game-icons.net/1x1/delapouite/sniffing-dog.html) | Delapouite |
+| ironHook | [pirate-hook](https://game-icons.net/1x1/delapouite/pirate-hook.html) | Delapouite |
+| canopy | [cargo-crate](https://game-icons.net/1x1/delapouite/cargo-crate.html) | Delapouite |
+| aites | [stone-throne](https://game-icons.net/1x1/lorc/stone-throne.html) | Lorc |
+| stageSpark | [small-fire](https://game-icons.net/1x1/lorc/small-fire.html) | Lorc |
+| memoryDecoy | [target-dummy](https://game-icons.net/1x1/lorc/target-dummy.html) | Lorc |
+| anomalyCore | [atom-core](https://game-icons.net/1x1/delapouite/atom-core.html) | Delapouite |
+| eliteGuard | [static-guard](https://game-icons.net/1x1/lorc/static-guard.html) | Lorc |
 
 ## 其他
 
